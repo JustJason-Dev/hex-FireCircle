@@ -1,0 +1,19 @@
+Config = {}
+Config.Duration = 15 -- seconds
+Config.Cooldown = 5 -- seconds, shared across commands
+Config.MaxCirclesPerPlayer = 2
+Config.FlameScale = 1.0
+Config.Spacing = 0.9 -- meters between emitters
+Config.MaxParticles = 84 -- per circle
+Config.MaxActiveCircles = 12 -- server-wide performance limit
+Config.DrawDistance = 100.0
+Config.GroundOffset = 0.05
+Config.Asset = 'core'
+Config.Effect = 'ent_amb_fbi_fire_lg'
+Config.Sizes = {
+    fcircle = 2.0,
+    fcircle2 = 4.0,
+    fcircle3 = 6.0,
+    fcircle4 = 8.0,
+    fcircle5 = 12.0
+}

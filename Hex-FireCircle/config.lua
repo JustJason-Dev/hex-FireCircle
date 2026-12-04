@@ -1,11 +1,11 @@
 Config = {}
 Config.Duration = 15 -- seconds
-Config.Cooldown = 5 -- seconds, shared across commands
-Config.MaxCirclesPerPlayer = 2
+Config.Cooldown = 0 -- seconds, shared across commands
+Config.MaxCirclesPerPlayer = 10
 Config.FlameScale = 1.0
 Config.Spacing = 0.9 -- meters between emitters
 Config.MaxParticles = 84 -- per circle
-Config.MaxActiveCircles = 12 -- server-wide performance limit
+Config.MaxActiveCircles = 64 -- server-wide performance limit
 Config.DrawDistance = 100.0
 Config.GroundOffset = 0.05
 Config.Asset = 'core'
